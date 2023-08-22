@@ -29,7 +29,7 @@ Insert the Discord Bot token here | [Need help with that?](https://discordgsm.co
 -----------------------------
 
 ### `client_id, client_secret, auth_url`
-Please check the [Website Setup Page(https://github.com/SkyAlumny/LawinServerV2-Modified/wiki/INSTALLATION-%7C-WEBSITE)
+Please check the [Website Setup Page](https://github.com/SkyAlumny/LawinServerV2-Modified/wiki/INSTALLATION-%7C-WEBSITE)
 
 -----------------------------
 
