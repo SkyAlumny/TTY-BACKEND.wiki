@@ -10,7 +10,7 @@
 
 **Configurate**
 
-Open [Config/config.json](Config/config.json)
+Open [Config/config.json](https://github.com/SkyAlumny/LawinServerV2-Modified/blob/main/Config/config.json)
 
 -----------------------------
 
