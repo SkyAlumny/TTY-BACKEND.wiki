@@ -33,7 +33,3 @@ Used to check if the API is online
 ## Success Response
 
 **Code** : `200 OK`
-
-**Content example**
-
-```
