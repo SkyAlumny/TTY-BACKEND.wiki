@@ -1,0 +1,9 @@
+# WELCOME TO THE WIKI
+
+## [START](https://github.com/SkyAlumny/LawinServerV2-Modified/wiki)
+
+## [INSTALLATION](https://github.com/SkyAlumny/LawinServerV2-Modified/wiki/How-to-setup)
+
+## [API](https://github.com/SkyAlumny/LawinServerV2-Modified/wiki/API)
+
+- [API | ACCOUNT CHECK](https://github.com/SkyAlumny/LawinServerV2-Modified/wiki/API-%7C-ACCOUNT-CHECK)
