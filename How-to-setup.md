@@ -9,6 +9,7 @@
 2. After installation you can close the Window
 
 **Configurate**
+
 Open [Config/config.json](Config/config.json)
 
 -----------------------------
